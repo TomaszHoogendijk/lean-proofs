@@ -6,6 +6,10 @@ $$\boxed{\left\lfloor\frac{n+4}{6}\right\rfloor}.$$
 
 This answers [Problem 8.4 of Dionatan R. Schmidt and Fernando C. Tura](https://arxiv.org/html/2612.02794#S8.Thmtheorem4), *The inertia of the distance matrix of threshold graphs*, arXiv:2612.02794v1.
 
+**Prior work.** The upper bound was proved in Lean earlier by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing)
+(PR #39111, merged 3 December 2026). This package is an independent proof; its
+addition is a Lean proof that the maximum is attained for every $n\ge1$.
+
 **No results from the paper are assumed.** There are two Lean proofs of the upper bound. The short proof below works directly with prefix sums. The [signature proof](SIGNATURE.md) establishes the positive-index identity in [equation (6.4)](https://arxiv.org/html/2612.02794#S6.E4) and handles all pivots exactly. The reduction proved here concerns the positive index at $\lambda=0$.
 
 ## What Lean proves

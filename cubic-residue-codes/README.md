@@ -10,6 +10,10 @@ Ma, Zhang and Du predict equality in the upper bound of
 $s,t$ are odd. Both examples satisfy the hypotheses and make the
 inequality strict.
 
+**Prior work.** The same weight-12 word at $p=37$ was found and checked in Lean
+earlier by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) (issue #44862, PR #44931) and lean4human, on
+18 December 2026. This package is an independent Lean proof.
+
 | $p$ | $s$ | $t$ | $4p=s^2+27t^2$ | Word weight | $(p+2)/3$ |
 |---:|---:|---:|---|---:|---:|
 | 37 | −11 | 1 | 148 = 121 + 27 | 6 + 6 = 12 | 13 |

@@ -1,4 +1,4 @@
-> **AI disclosure:** the proof, the Lean code and this text were written by an AI (OpenAI Codex). "I"/"we" in the text refers to the AI. Tomasz ran the experiment: he set the direction and quality bar and chose this problem from AI-suggested shortlists. Claude (Anthropic) checked that the theorem matches the upstream statement and compiled it. This is a first Lean proof of a known result listed under Erdős #782, not a solution of an open problem.
+> **AI disclosure:** the proof, the Lean code and this text were written by an AI (OpenAI Codex). "I"/"we" in the text refers to the AI. Tomasz ran the experiment: he set the direction and quality bar and chose this problem from AI-suggested shortlists. Claude (Anthropic) checked that the theorem matches the upstream statement and compiled it. This is a Lean proof of a known result listed under Erdős #782, not a solution of an open problem. An earlier Lean proof exists in [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) (November 2026).
 
 # Erdős 782 · No four squares in arithmetic progression
 

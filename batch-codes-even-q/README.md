@@ -10,8 +10,10 @@ This includes the even orders $q\ge4$ and dimensions $s\ge3$ left open in [§5 o
 
 **Prior work.** A written proof of the even case by Yongxian Zhang was posted on
 Zenodo ([record 24615133](https://zenodo.org/records/24615133)) on 28 November 2026,
-before this formalization. As far as we could find, this is the first complete Lean
-proof; we do not claim to be the first to prove the statement.
+before this formalization. A Lean proof by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing)
+was opened as PR #40877 on 6 December 2026 and merged as PR #45645 on 19 December 2026,
+also before ours. This package is an independent Lean proof; it additionally
+classifies all optimal matrices (`optimal_iff`).
 
 [Read the short proof and the self-contained argument](PROOF.md). The key step is to expand the entire product of $N+1$ linear factors. For $q=p^e>2$, we have $N+1\equiv2\pmod q$, so $v_p(N+1)<e$. The factorial estimate therefore survives the extra factor, including in characteristic two.
 

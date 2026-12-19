@@ -8,6 +8,11 @@ that cycle can change which pressing orders succeed. Together they give the
 characterization asked about in the paper: a finite graph is edge indifferent over
 $\mathbb F_3$ exactly when it is acyclic.
 
+**Prior work.** Scott Schubr posted the same sign-switching argument, with a
+fuller classification, on Zenodo on 9 December 2026
+([doi:10.5281/zenodo.25029164](https://doi.org/10.5281/zenodo.25029164)).
+This package is an independent Lean proof.
+
 Both results are in [PressingSequences.lean](PressingSequences.lean).
 
 ```lean

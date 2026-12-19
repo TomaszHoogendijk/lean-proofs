@@ -5,6 +5,14 @@ For every **n ≥ 3**, the answer is **2n − 2**. The first two vertices, 0 and
 vertices. They form a clique and see both endpoints. Put **m = 2k + 2**.
 
 This addresses [Problem 7.4 of Adriaensen et al.](https://arxiv.org/html/2603.04909v4).
+
+**Priority.** This is, as far as we know, the first complete end-to-end Lean proof
+of the problem as stated in formal-conjectures (public on 19 December 2026,
+[formal-conjectures issue #10809](https://github.com/google-deepmind/formal-conjectures/issues/10809)).
+It is not the first proof. An AI-agent proof for all n ≥ 3 is in
+[FlareZ123/sniper](https://github.com/FlareZ123/sniper) (commits dated 9 December 2026,
+Lean only partial), and Zixuan He posted a written proof on Zenodo on
+14 December 2026 (doi:10.5281/zenodo.25214581, later removed).
 The pinned [Lean question](https://github.com/google-deepmind/formal-conjectures/blob/a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e/FormalConjectures/Arxiv/2603.04909/ProperHatGuessing.lean)
 comes from `google-deepmind/formal-conjectures` at
 `a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e`.
