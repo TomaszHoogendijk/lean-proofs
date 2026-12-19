@@ -1,4 +1,4 @@
-> **AI disclosure:** the proof, the Lean code and this text were written by an AI (OpenAI Codex). "I"/"we" in the text refers to the AI. Tomasz chose the problem and directed the runs, and Claude (Anthropic) checked that the theorem matches the upstream statement and compiled it. This is a first Lean proof of a known result listed under Erdős #216, not a solution of an open problem.
+> **AI disclosure:** the proof, the Lean code and this text were written by an AI (OpenAI Codex). "I"/"we" in the text refers to the AI. Tomasz set the goal, approved this target suggested by AI (Claude and ChatGPT), ran the prompts in Codex and decided what to publish. Claude (Anthropic) checked that the theorem matches the upstream statement and compiled it. This is a first Lean proof of a known result listed under Erdős #216, not a solution of an open problem.
 
 # Erdős 216 · Five points force an empty quadrilateral
 
