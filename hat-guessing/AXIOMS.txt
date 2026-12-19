@@ -1,0 +1,3 @@
+'Arxiv.«2603.04909».properHatGuessingNumber_completeGraphMinusEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

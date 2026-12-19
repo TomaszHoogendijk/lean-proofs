@@ -1,0 +1,6 @@
+.local/
+.lake/
+.cache/
+work/
+__pycache__/
+.DS_Store
