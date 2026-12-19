@@ -1,9 +1,12 @@
-import FormalConjecturesForMathlib.Combinatorics.AP.Basic
-import Mathlib.NumberTheory.PythagoreanTriples
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Zify
+module
+
+public import FormalConjecturesForMathlib.Combinatorics.AP.Basic
+public import Mathlib.NumberTheory.PythagoreanTriples
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Zify
+public import Mathlib.Tactic.IntervalCases
 
 /-!
 # Fermat's four squares theorem (Erdős 782, variant)
@@ -13,6 +16,8 @@ Poorten, *Fermat's Four Squares Theorem*, https://arxiv.org/abs/0712.3850.
 We descend on the second coordinate of a pair giving a square product.
 The last theorem uses the progression predicate from formal-conjectures.
 -/
+
+@[expose] public section
 
 namespace Erdos782
 

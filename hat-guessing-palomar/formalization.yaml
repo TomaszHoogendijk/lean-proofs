@@ -1,0 +1,135 @@
+version: "v0.4"
+
+project:
+  name: "The proper hat guessing number of the complete graph minus an edge is 2n - 2"
+  description: >-
+    In the proper hat guessing game on a graph G, an adversary gives every vertex a hat colour
+    from q colours so that adjacent vertices get different colours. Each vertex sees the colours
+    of its neighbours and guesses its own colour, following a strategy fixed in advance. The
+    players win if at least one vertex guesses correctly. The proper hat guessing number HG_P(G)
+    is the largest q for which the players have a winning strategy. Adriaensen, Bentley, Bishnoi,
+    Cames van Batenburg, Kreiger, van der Kuil, Mandal, Ramachandran and Tuite (arXiv:2603.04909)
+    show that HG_P(K_n) = 2n - 1, state that HG_P(K_n - e) is 2n - 3 or 2n - 2 for the complete
+    graph minus an edge, and ask which (Problem 7.4). This project proves in Lean 4 that
+    HG_P(K_n - e) = 2n - 2 for every n >= 3. The upper bound is a counting argument: the adversary
+    gives the two endpoints of the missing edge the same colour, and a winning strategy with more
+    than 2n - 2 colours would give an injection from a larger finite set into a smaller one. The
+    lower bound is an explicit winning strategy with 2n - 2 colours. The colours are placed on a
+    circle, the colours worn by the clique are read as closing brackets and the others as opening
+    brackets, the two endpoints of the missing edge guess the two colours left unmatched, and each
+    clique vertex inverts the deletion of one closing bracket. The statement and all definitions
+    are copied verbatim from google-deepmind/formal-conjectures.
+  authors:
+    - "Tomasz Hoogendijk"
+  responsible_maintainers:
+    - "Tomasz Hoogendijk"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Proof that the proper hat guessing number of K_n minus an edge equals 2n - 2 for all n >= 3"
+    type: "original-proof"
+    relationship: "other"
+    note: >-
+      First presented in this repository. We searched on 19 December 2026 (arXiv listings and
+      citations of arXiv:2603.04909, the formal-conjectures issues and pull requests, the Palomar
+      registry, MathWorld and general web search) and found no proof for general n. Finite cases
+      were known before: n = 3 (the path on three vertices, Lemma 4.1 of the paper), n = 4
+      (integer programming, in the paper) and n = 5 to 8 (computer search by M. Protti, 2026,
+      as listed on MathWorld). Novelty beyond this search is not established.
+  - title: "Hat guessing with proper colorings"
+    authors:
+      - "Sam Adriaensen"
+      - "Peter Bentley"
+      - "Anurag Bishnoi"
+      - "Wouter Cames van Batenburg"
+      - "Michael Kreiger"
+      - "Lars van der Kuil"
+      - "Saptarshi Mandal"
+      - "Anurag Ramachandran"
+      - "James Tuite"
+    id: "arXiv:2603.04909"
+    type: "paper"
+    location: "Problem 7.4"
+    relationship: "background"
+    note: >-
+      Defines the game and poses the problem. The paper states that the value is 2n - 3 or
+      2n - 2. The Lean proof here does not use the paper's results; it proves both bounds.
+    author_endorsement: "not-contacted"
+  - title: "google-deepmind/formal-conjectures, FormalConjectures/Arxiv/2603.04909/ProperHatGuessing.lean"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e/FormalConjectures/Arxiv/2603.04909/ProperHatGuessing.lean"
+    type: "other"
+    relationship: "background"
+    note: >-
+      Source of the Lean statement. The definitions Strategy, Strategy.IsWinning,
+      properHatGuessingNumber and completeGraphMinusEdge and the theorem statement in
+      Challenge.lean are copied verbatim from this file at the pinned commit.
+
+related_formalizations: []
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C57", "91A43", "05C15"]
+
+status:
+  scope: >-
+    One theorem, properHatGuessingNumber_completeGraphMinusEdge, for all n >= 3, together with the
+    value of its answer definition. Nothing else from the paper is formalised.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Arxiv.«2603.04909».properHatGuessingNumber_completeGraphMinusEdge"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "autonomous"
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        A single Codex agent session with a local Lean 4 and Mathlib installation and shell
+        access. It was given the formal-conjectures statement and asked to settle the problem
+        and produce a complete Lean proof with no sorry, no native_decide and no new axioms.
+      prompting_notes: >-
+        The human author chose the problem and wrote the task. The mathematical idea, the proof
+        and all Lean code were produced by the agent.
+    - method: "agent"
+      models: ["claude-fable-5-2"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Independent review on a separate machine: recompiled the proof against
+        formal-conjectures at the pinned commit, checked that the statement and definitions are
+        unchanged, printed the axioms, ported the project to Lean 4.37.1 and wrote the
+        Challenge and Solution modules and this metadata. `lake comparator` accepts the Solution.
+  notes: >-
+    This work is AI-generated. The human author selected the problem, directed the runs and
+    takes responsibility for the submission. The human author did not write the proof.
+
+fidelity:
+  divergences: >-
+    None in the statement. Challenge.lean drops the formal-conjectures import and its
+    `category` attribute so that the Challenge imports only Mathlib. The answer definition
+    `properHatGuessingNumber_completeGraphMinusEdge.answer` is a hole in the Challenge and is
+    `fun n => 2 * n - 2` in the Solution. It is constrained by the theorem: the theorem says
+    the answer at n equals sSup of the set of q with a winning strategy, for every n >= 3, so
+    only the values at n < 3 are free. Natural subtraction is harmless since 2n - 2 >= 4 there.
+    The complete graph minus an edge is modelled on Fin n with the edge between 0 and 1 removed.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["Claude (Anthropic), claude-fable-5-2"]
+  notes: >-
+    The proof is checked by the Lean kernel. An AI reviewer independently rebuilt it, compared
+    the statement with the upstream file, and read the upper bound and the reduction of the
+    lower bound to a statement about colour sets. No human expert has reviewed the mathematics.
+
+alignment:
+  namespace: "Arxiv.«2603.04909»"
+  statements:
+    - source: "arXiv:2603.04909, Problem 7.4"
+      lean: "Arxiv.«2603.04909».properHatGuessingNumber_completeGraphMinusEdge"
+      module: "Challenge"
+      status: "proved"
+      note: "The problem asks for the value; the answer definition records it as 2n - 2."
