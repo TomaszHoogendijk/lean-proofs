@@ -16,7 +16,7 @@ $2n - 2$ colours) and `HatMatching.upper` (no winning strategy with more colours
 
 @[expose] public section
 
-namespace Arxiv.«2603.04909»
+namespace Arxiv.ProperHatGuessing
 
 /-- A strategy for the `q`-colour hat guessing game on `G`: each vertex guesses its own colour from
 the colours of its neighbours. -/
@@ -62,6 +62,6 @@ theorem properHatGuessingNumber_completeGraphMinusEdge {n : ℕ} (hn : 3 ≤ n) 
   rw [show 2 * (k+2) - 2 = 2*k + 2 by omega]
   exact le_antisymm (csSup_le ⟨_, greatest.1⟩ greatest.2) (le_csSup bounded greatest.1)
 
-end Arxiv.«2603.04909»
+end Arxiv.ProperHatGuessing
 
-#print axioms Arxiv.«2603.04909».properHatGuessingNumber_completeGraphMinusEdge
+#print axioms Arxiv.ProperHatGuessing.properHatGuessingNumber_completeGraphMinusEdge

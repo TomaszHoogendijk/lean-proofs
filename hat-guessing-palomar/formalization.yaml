@@ -78,7 +78,7 @@ status:
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
   main_results:
-    - declaration: "Arxiv.«2603.04909».properHatGuessingNumber_completeGraphMinusEdge"
+    - declaration: "Arxiv.ProperHatGuessing.properHatGuessingNumber_completeGraphMinusEdge"
       file: "Solution.lean"
       sorry_count: 0
       axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -110,7 +110,9 @@ automation:
 fidelity:
   divergences: >-
     None in the statement. Challenge.lean drops the formal-conjectures import and its
-    `category` attribute so that the Challenge imports only Mathlib. The answer definition
+    `category` attribute so that the Challenge imports only Mathlib. The upstream namespace
+    `Arxiv.«2603.04909»` is renamed to `Arxiv.ProperHatGuessing`, because the registry accepts
+    only plain identifier components in declaration names. The answer definition
     `properHatGuessingNumber_completeGraphMinusEdge.answer` is a hole in the Challenge and is
     `fun n => 2 * n - 2` in the Solution. It is constrained by the theorem: the theorem says
     the answer at n equals sSup of the set of q with a winning strategy, for every n >= 3, so
@@ -126,10 +128,10 @@ review:
     lower bound to a statement about colour sets. No human expert has reviewed the mathematics.
 
 alignment:
-  namespace: "Arxiv.«2603.04909»"
+  namespace: "Arxiv.ProperHatGuessing"
   statements:
     - source: "arXiv:2603.04909, Problem 7.4"
-      lean: "Arxiv.«2603.04909».properHatGuessingNumber_completeGraphMinusEdge"
+      lean: "Arxiv.ProperHatGuessing.properHatGuessingNumber_completeGraphMinusEdge"
       module: "Challenge"
       status: "proved"
       note: "The problem asks for the value; the answer definition records it as 2n - 2."

@@ -1,7 +1,7 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "theorem_names": ["Arxiv.«2603.04909».properHatGuessingNumber_completeGraphMinusEdge"],
-  "definition_names": ["Arxiv.«2603.04909».properHatGuessingNumber_completeGraphMinusEdge.answer"],
+  "theorem_names": ["Arxiv.ProperHatGuessing.properHatGuessingNumber_completeGraphMinusEdge"],
+  "definition_names": ["Arxiv.ProperHatGuessing.properHatGuessingNumber_completeGraphMinusEdge.answer"],
   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
 }

@@ -28,14 +28,16 @@ This is the statement of record. The definitions `Strategy`, `Strategy.IsWinning
 `properHatGuessingNumber_completeGraphMinusEdge`, are copied verbatim from
 google-deepmind/formal-conjectures at commit `a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e`
 (`FormalConjectures/Arxiv/2603.04909/ProperHatGuessing.lean`). Only the import line and the
-`category` attribute of that project are dropped. The value
+`category` attribute of that project are dropped, and the namespace `Arxiv.«2603.04909»` is
+renamed to `Arxiv.ProperHatGuessing`, because the registry accepts only plain identifier
+components in declaration names. The value
 `properHatGuessingNumber_completeGraphMinusEdge.answer` is left open here and is supplied by the
 Solution as `fun n => 2 * n - 2`.
 -/
 
 @[expose] public section
 
-namespace Arxiv.«2603.04909»
+namespace Arxiv.ProperHatGuessing
 
 /-- A strategy for the `q`-colour hat guessing game on `G`: each vertex guesses its own colour from
 the colours of its neighbours. -/
@@ -66,4 +68,4 @@ theorem properHatGuessingNumber_completeGraphMinusEdge {n : ℕ} (hn : 3 ≤ n) 
       properHatGuessingNumber_completeGraphMinusEdge.answer n := by
   sorry
 
-end Arxiv.«2603.04909»
+end Arxiv.ProperHatGuessing
