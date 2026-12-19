@@ -1,0 +1,15 @@
+name = "erdos675"
+version = "0.1.0"
+defaultTargets = ["Erdos675"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures.git"
+rev = "a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e"
+
+[[lean_lib]]
+name = "Erdos675"

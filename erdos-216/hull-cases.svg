@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img" aria-labelledby="title desc">
+  <title id="title">How to choose four vertices from five points</title>
+  <desc id="desc">The filled teal quadrilateral keeps four points and excludes the orange ring. For a hull with four or three vertices, the line through u and v places a and b on the same side and the omitted vertex c on the other.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #183143; }
+    .heading { font-size: 19px; font-weight: 650; }
+    .legend { font-size: 15px; }
+    .label { font-family: Georgia, serif; font-size: 20px; font-style: italic; }
+    .note { font-size: 16px; }
+    .old { fill: none; stroke: #8599a5; stroke-width: 1.8; stroke-dasharray: 6 5; }
+    .quad { fill: #c9ede8; stroke: #00786c; stroke-width: 3; stroke-linejoin: round; }
+    .support { fill: none; stroke: #3956ac; stroke-width: 2; stroke-dasharray: 5 4; }
+    .kept { fill: #006f64; stroke: white; stroke-width: 1.7; }
+    .end { fill: #314d9e; stroke: white; stroke-width: 1.7; }
+    .omitted { fill: #ffffff; stroke: #c45214; stroke-width: 3; }
+    .orange { fill: #a4410d; }
+    .blue { fill: #314d9e; }
+  </style>
+  <rect x="0" y="0" width="960" height="414" rx="8" fill="#ffffff"/>
+  <g text-anchor="middle">
+    <text class="heading" x="160" y="35">Five hull vertices</text>
+    <text class="heading" x="480" y="35">Four hull vertices</text>
+    <text class="heading" x="800" y="35">Three hull vertices</text>
+    <path d="M320 16V340 M640 16V340" stroke="#e0e7eb"/>
+  </g>
+  <g>
+    <polygon class="old" points="72,293 248,293 248,161 160,73 72,161"/>
+    <polygon class="quad" points="72,293 248,293 248,161 72,161"/>
+    <circle class="kept" cx="72" cy="293" r="6.1"/>
+    <circle class="kept" cx="248" cy="293" r="6.1"/>
+    <circle class="kept" cx="248" cy="161" r="6.1"/>
+    <circle class="omitted" cx="160" cy="73" r="6.1"/>
+    <text class="label orange" x="179" y="72" text-anchor="middle">c</text>
+    <circle class="kept" cx="72" cy="161" r="6.1"/>
+    <text class="note" text-anchor="middle" x="160" y="340">Any four vertices work.</text>
+  </g>
+  <g>
+    <polygon class="old" points="378,293 582,293 582,89 378,89"/>
+    <polygon class="quad" points="378,293 582,293 582,89 429,191"/>
+    <line class="support" x1="350" y1="243.667" x2="610" y2="70.3333"/>
+    <circle class="kept" cx="378" cy="293" r="6.1"/>
+    <text class="label" x="362" y="306" text-anchor="middle">a</text>
+    <circle class="kept" cx="582" cy="293" r="6.1"/>
+    <text class="label" x="598" y="306" text-anchor="middle">b</text>
+    <circle class="end" cx="582" cy="89" r="6.1"/>
+    <text class="label blue" x="564" y="84" text-anchor="middle">v</text>
+    <circle class="omitted" cx="378" cy="89" r="6.1"/>
+    <text class="label orange" x="361" y="84" text-anchor="middle">c</text>
+    <circle class="end" cx="429" cy="191" r="6.1"/>
+    <text class="label blue" x="429" y="178" text-anchor="middle">u</text>
+    <text class="note" text-anchor="middle" x="480" y="340">D(a) = −4,  D(b) = −12,  D(c) = 8</text>
+  </g>
+  <g>
+    <polygon class="old" points="695,293 905,293 695,83"/>
+    <polygon class="quad" points="695,293 905,293 765,258 730,258"/>
+    <line class="support" x1="670" y1="258" x2="930" y2="258"/>
+    <circle class="kept" cx="695" cy="293" r="6.1"/>
+    <text class="label" x="679" y="306" text-anchor="middle">a</text>
+    <circle class="kept" cx="905" cy="293" r="6.1"/>
+    <text class="label" x="921" y="306" text-anchor="middle">b</text>
+    <circle class="omitted" cx="695" cy="83" r="6.1"/>
+    <text class="label orange" x="678" y="78" text-anchor="middle">c</text>
+    <circle class="end" cx="730" cy="258" r="6.1"/>
+    <text class="label blue" x="730" y="245" text-anchor="middle">u</text>
+    <circle class="end" cx="765" cy="258" r="6.1"/>
+    <text class="label blue" x="765" y="245" text-anchor="middle">v</text>
+    <text class="note" text-anchor="middle" x="800" y="340">D(a) = −1,  D(b) = −1,  D(c) = 5</text>
+  </g>
+  <path d="M28 360H932" stroke="#dfe7ea"/>
+  <g class="legend">
+    <path class="old" d="M53 386h32"/>
+    <text x="96" y="391">Original hull</text>
+    <rect class="quad" x="254" y="378" width="24" height="16" rx="2"/>
+    <text x="290" y="391">Selected quadrilateral</text>
+    <path class="support" d="M516 386h32"/>
+    <text x="560" y="391">Line through u and v</text>
+    <circle class="omitted" cx="771" cy="386" r="6"/>
+    <text x="788" y="391">Omitted vertex</text>
+  </g>
+</svg>

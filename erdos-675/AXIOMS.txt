@@ -1,0 +1,2 @@
+'Erdos675.erdos_675.variants.squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675.erdos_675.variants.squarefree.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
