@@ -1,4 +1,4 @@
-> **AI disclosure:** this journal, the proof and the Lean code were written by an AI (OpenAI Codex). "I" in the entries refers to the AI. Tomasz chose the problem and directed the runs, and the result was independently compiled and checked by Claude (Anthropic).
+> **AI disclosure:** this journal, the proof and the Lean code were written by an AI (OpenAI Codex). "I" in the entries refers to the AI. Tomasz set the goal, approved this target suggested by AI (Claude and ChatGPT), ran the prompts in Codex and decided what to publish. The result was independently compiled and checked by Claude (Anthropic).
 
 # A missing edge and two hidden hats
 

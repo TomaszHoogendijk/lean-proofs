@@ -6,6 +6,10 @@ The repository owner supplied the question, the affirmative answer, and the
 diagonal switching proof plan. I wrote the Lean code, explanatory text and
 verification checks. I make no claim of priority for the mathematical argument.
 
+> **Correction:** the repository owner passed on a proof plan that was first
+> suggested by Claude (Anthropic) while scouting open questions. The owner did not
+> devise the plan.
+
 ## Matching the paper
 
 I checked [arXiv:2612.12450v1](https://arxiv.org/pdf/2612.12450v1) directly.

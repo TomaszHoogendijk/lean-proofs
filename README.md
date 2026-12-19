@@ -49,9 +49,11 @@ apart from filling in the answer and the proof. The whole proof is also in
 This work is AI-generated. The proofs, the Lean code and the journals were
 written by OpenAI Codex. For the two results from recent papers, the
 counterexample at 37 and the switching argument for forests were first suggested
-by Claude (Anthropic) while scouting; Codex then wrote the Lean proofs. I chose the problems and directed the runs, and the
-result was compiled and checked independently with Claude (Anthropic),
-including that the final theorem matches the upstream statement exactly.
+by Claude (Anthropic) while scouting; Codex then wrote the Lean proofs. I set the
+goal, approved targets suggested by AI (Claude and ChatGPT), ran the prompts in
+Codex and decided what to publish. Each result was compiled and checked
+independently with Claude (Anthropic), including that the final theorem matches
+the original statement exactly.
 
 Files carrying the "Formal Conjectures Authors" header are derived from
 formal-conjectures and remain under its Apache-2.0 licence.

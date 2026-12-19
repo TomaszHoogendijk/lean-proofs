@@ -69,3 +69,5 @@ The counterexample at 37 was found by Claude (Anthropic) while scouting open
 questions. OpenAI Codex wrote the Lean proof, found the second example at 61 and
 wrote this text. Claude then checked the statement against the paper,
 recomputed both codewords and rebuilt the package independently.
+Tomasz set the goal, approved this target suggested by AI (Claude and ChatGPT),
+ran the prompts in Codex and decided what to publish.
