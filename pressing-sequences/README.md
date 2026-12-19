@@ -106,5 +106,4 @@ The diagonal switching argument for the forest direction was suggested by
 Claude (Anthropic) while scouting open questions. OpenAI Codex wrote the Lean
 proof, the converse and this text. Claude then checked the statement against
 the paper and rebuilt the package independently.
-Tomasz set the goal, approved this target suggested by AI (Claude and ChatGPT),
-ran the prompts in Codex and decided what to publish.
+Tomasz ran the experiment: he set the direction and quality bar and chose this problem from AI-suggested shortlists.

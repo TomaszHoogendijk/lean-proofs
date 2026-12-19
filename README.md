@@ -46,14 +46,13 @@ apart from filling in the answer and the proof. The whole proof is also in
 
 ## AI assistance
 
-This work is AI-generated. The proofs, the Lean code and the journals were
-written by OpenAI Codex. For the two results from recent papers, the
-counterexample at 37 and the switching argument for forests were first suggested
-by Claude (Anthropic) while scouting; Codex then wrote the Lean proofs. I set the
-goal, approved targets suggested by AI (Claude and ChatGPT), ran the prompts in
-Codex and decided what to publish. Each result was compiled and checked
-independently with Claude (Anthropic), including that the final theorem matches
-the original statement exactly.
+I ran this as an experiment: can today's AI resolve genuine open research
+questions? I set the direction and quality bar, chose which problems to pursue,
+and had different AI systems check each other. Claude and ChatGPT shortlisted
+problems, OpenAI Codex wrote machine-checked Lean proofs, and Claude verified
+them independently, supplying the key idea in two cases. Result: an open problem
+from a 2026 paper and two questions from papers posted this month, answered. The
+mathematics is the AI's; the orchestration is mine.
 
 Files carrying the "Formal Conjectures Authors" header are derived from
 formal-conjectures and remain under its Apache-2.0 licence.
