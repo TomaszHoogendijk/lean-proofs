@@ -1,0 +1,155 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "The all-rebel fashion game with three actions and equal parts",
+    "description": "For every positive number of equal parts and positive part size, the Lean proof gives the exact smallest attainable worst defect and maximum minimum utility for three actions. For m = 3r+1 and r positive, the defect is rs minus the largest feasible saving, with a ceiling and divisibility test. A second theorem proves the pointwise test for k at least 3 and m+2 = k(r+1).",
+    "authors": [
+      "Tomasz Hoogendijk"
+    ],
+    "responsible_maintainers": [
+      "Tomasz Hoogendijk"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C57",
+      "91A43"
+    ]
+  },
+  "sources": [
+    {
+      "title": "An exact saving criterion for equal parts with m+2 = k(r+1)",
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "The proof and its three-action consequence are developed in this project. No priority claim is made."
+    },
+    {
+      "title": "The fashion game on complete multipartite graphs",
+      "authors": [
+        "Yuki Goto",
+        "Yoshio Sano"
+      ],
+      "id": "arXiv:2612.25267",
+      "type": "paper",
+      "relationship": "background",
+      "location": "pp. 1–2 and Section 4",
+      "note": "Game definitions, earlier cases and fixed-action-count algorithm."
+    },
+    {
+      "title": "The four-part all-rebel case, trureturing #45134",
+      "authors": [
+        "ElonSG"
+      ],
+      "id": "https://github.com/the-omega-institute/trureturing/pull/45134",
+      "type": "other",
+      "relationship": "background",
+      "note": "The m = 4 result predates this work. It inspired the count table, support bounds and construction with a shared colour."
+    },
+    {
+      "title": "On t-relaxed coloring of complete multi-partite graphs",
+      "authors": [
+        "Jun Lan",
+        "Wensong Lin"
+      ],
+      "type": "paper",
+      "id": "arXiv:2106.07398",
+      "location": "Lemma 2.1",
+      "relationship": "background",
+      "note": "The bound for one colour in several parts is proved directly in this development."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/the-omega-institute/trureturing/pull/45134",
+      "relationship": "builds-on",
+      "note": "Earlier formalization of the m = 4, k = 3 special case. This proof generalizes its counting and construction ideas."
+    }
+  ],
+  "status": {
+    "scope": "All positive m and s for three actions and all rebels with equal part sizes. The general saving criterion requires k ≥ 3, m+2 = k(r+1) and r ≥ 1. Counts concern the solution and its support module. Only the challenge has two intentional holes.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "FashionRegistry.three_actions",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "FashionRegistry.saving_iff",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      }
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "Codex developed the Lean proof from an AI-generated mathematical draft, ran local checks and prepared the 4.37.1 package. A separate Codex reviewer examined the original result."
+      },
+      {
+        "method": "agent",
+        "framework": "Claude Code",
+        "models": [
+          "claude-opus-5-5"
+        ],
+        "tool_setup": "Claude read the original proof and compared the definitions and conclusions with the supplied target, including boundary examples. It did not run Lean or search the literature."
+      }
+    ],
+    "notes": "Tomasz Hoogendijk selected the problem, directed the work and is responsible for this submission. The mathematical draft and Lean proof were AI-generated."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "OpenAI Codex",
+      "Claude (Anthropic), claude-opus-5-5"
+    ],
+    "notes": "The agent reviews concerned the original research files before the packaging changes. No human expert review, independent review of the port or verification of priority is claimed."
+  },
+  "alignment": {
+    "namespace": "FashionRegistry",
+    "statements": [
+      {
+        "source": "Exact three-action formula in README.md",
+        "lean": "FashionRegistry.three_actions",
+        "module": "Challenge",
+        "status": "proved",
+        "note": "Optimal asserts attainment and minimality of the defect. MaxMin asserts both directions for the resulting utility."
+      },
+      {
+        "source": "Pointwise saving criterion in README.md",
+        "lean": "FashionRegistry.saving_iff",
+        "module": "Challenge",
+        "status": "proved",
+        "note": "For positive r and δ, d+δ = r*s fixes the target. Feasible is equivalent to Accept, including the divisibility test at equality."
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "This project treats ordinary all-rebel assignments with equal part sizes. It includes a one-part extension with zero degree. It does not assert an equilibrium or address fractional assignments, mixed types, unequal parts or all residues for arbitrary k."
+  }
+}
