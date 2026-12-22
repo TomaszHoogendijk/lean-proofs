@@ -6,13 +6,22 @@ vertices. They form a clique and see both endpoints. Put **m = 2k + 2**.
 
 This addresses [Problem 7.4 of Adriaensen et al.](https://arxiv.org/html/2603.04909v4).
 
-**Priority.** This is, as far as we know, the first complete end-to-end Lean proof
-of the problem as stated in formal-conjectures (public on 19 December 2026,
-[formal-conjectures issue #10809](https://github.com/google-deepmind/formal-conjectures/issues/10809)).
-It is not the first proof. An AI-agent proof for all n ≥ 3 is in
-[FlareZ123/sniper](https://github.com/FlareZ123/sniper) (commits dated 9 December 2026,
-Lean only partial), and Zixuan He posted a written proof on Zenodo on
-14 December 2026 (doi:10.5281/zenodo.25214581, later removed).
+**Priority.** Agent 67's
+[written solution in FlareZ123/sniper](https://github.com/FlareZ123/sniper/blob/1470fd8a86dc3060a0b62fd7997f241ac678cf2c/problems/proper-hat-guessing-near-complete/results/proper-hat-guessing-near-complete.md)
+is dated 9 December 2026 (its Lean part is incomplete), and
+[Zixuan He's Theorem 1](https://worldresearchstate.com/research/papers/WRS-P009715/v/1/)
+is dated 14 December. I linked a complete Lean proof of the Formal Conjectures
+statement publicly on
+[19 December at 03:22 UTC](https://github.com/google-deepmind/formal-conjectures/issues/10809).
+The other complete Lean proof I located, by
+[synsis](https://github.com/synsis/CanonLeanBridge/commit/be79cefda7d039c50276c1a0aa931d1bced751fa),
+has a commit timestamp of 19:08 UTC that day. So this is not the first proof, but
+as far as I know, it is the first complete Lean proof of this statement.
+
+**Who did what.** Tomasz Hoogendijk chose the problem, directed the work and
+decided to publish it. OpenAI Codex developed the argument and wrote the Lean
+proof. Claude independently compiled and reviewed it.
+
 The pinned [Lean question](https://github.com/google-deepmind/formal-conjectures/blob/a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e/FormalConjectures/Arxiv/2603.04909/ProperHatGuessing.lean)
 comes from `google-deepmind/formal-conjectures` at
 `a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e`.

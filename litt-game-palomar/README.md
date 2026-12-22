@@ -26,14 +26,14 @@ For instance, length 31 gives at least three reversals by the rational construct
 
 ## Prior work
 
-[Vaios Laschos’s paper](https://arxiv.org/pdf/2612.29309v1#page=25) motivates this investigation. Multiple reversals were already known.
+[Vaios Laschos’s paper](https://arxiv.org/pdf/2612.29309v1#page=25) motivates this investigation. Multiple reversals were already known. [Version 2 of the paper, Theorem 36](https://arxiv.org/pdf/2612.29309v2#page=28), bounds the number for each fixed word length. Remark 39 leaves the maximum by length unknown. The result here proves unboundedness as length varies.
 
 - [Laschos’s six-change example](https://github.com/artnoage/litts-game-lean/blob/1eddaa800e0b31ff08e4342a7708b71ef774408e/lead-changes/exact-six-changes.md) skips tied horizons. Here both adjacent horizons must have strict opposite leads.
 - [The Omega Institute’s trureturing #45386](https://github.com/the-omega-institute/trureturing/pull/45386) gives two changes. See also [the two-hit argument](https://github.com/the-omega-institute/trureturing/issues/45379) and [an earlier Lean example](https://github.com/Matthew-Eucaristo/math-problems/tree/aa196d1edd86b79f789ccf2aa7b27e76c8819ae0/problems/litt-two-reversals).
 - [Andrew Caleshu’s research note](https://github.com/Caleshu/math-conjectures/blob/b103f58da59de4d7b1bf24ad7ff33af1843b0851/ResearchNotes/LittGameReversals/full-paper.tex) reports a finite bound for each fixed word length. This is complementary. A bound that depends on the length can grow without limit. The proofs here do not rely on that bound.
 - The rational construction uses [classical Zimin recursion](https://arxiv.org/pdf/1510.03917#page=3).
 
-The contribution here concerns unboundedness as length varies. No priority claim is made.
+Previous examples gave finitely many lead changes. Here the number is unbounded as word length varies, even with one fixed three-letter distribution. As far as I know, this result is new.
 
 ## Formalization and credits
 

@@ -12,8 +12,11 @@ This includes the even orders $q\ge4$ and dimensions $s\ge3$ left open in [§5 o
 Zenodo ([record 24615133](https://zenodo.org/records/24615133)) on 28 November 2026,
 before this formalization. A Lean proof by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing)
 was opened as PR #40877 on 6 December 2026 and merged as PR #45645 on 19 December 2026,
-also before ours. This package is an independent Lean proof; it additionally
-classifies all optimal matrices (`optimal_iff`).
+also before ours. This package is an independent Lean proof.
+[Zhang's proof](https://zenodo.org/records/24615133) already shows that every optimal
+matrix has exactly two nonzero indexed columns per projective point. This Lean
+development proves the equivalence in both directions for fields of order greater
+than two ([`optimal_iff`](BatchCodesEvenQ/Classification.lean)).
 
 [Read the short proof and the self-contained argument](PROOF.md). The key step is to expand the entire product of $N+1$ linear factors. For $q=p^e>2$, we have $N+1\equiv2\pmod q$, so $v_p(N+1)<e$. The factorial estimate therefore survives the extra factor, including in characteristic two.
 
@@ -57,11 +60,11 @@ lake env leanchecker -v BatchCodesEvenQ
 3. [Polarization](BatchCodesEvenQ/Polarization.lean) uses inclusion-exclusion on request labels to extract the two permutations. [Serving](BatchCodesEvenQ/Serving.lean) converts them to disjoint singletons and pairs.
 4. [LowerBound](BatchCodesEvenQ/LowerBound.lean) and [Minimum](BatchCodesEvenQ/Minimum.lean) finish the matrix minimization. [Classification](BatchCodesEvenQ/Classification.lean) gives the equality case and proves that every serving matrix has full rank for positive list size.
 
-## AI assistance
+## Who did what
 
-OpenAI Codex found the proof, wrote the Lean code and wrote this text. Claude
-(Anthropic) proposed the target while scouting, with randomized computer tests
-and suggested approaches; Codex took a different route, extending the paper's
-determinant method. Claude then checked the statement against the papers and
-rebuilt the package independently. Tomasz ran the experiment: he set the
-direction and quality bar and chose this problem from AI-suggested shortlists.
+Tomasz Hoogendijk chose this problem from an AI-generated shortlist, directed the
+project and decided to publish the result. OpenAI Codex found the proof, wrote the
+Lean code and wrote this text. Claude (Anthropic) proposed the target while
+scouting, with randomized computer tests and suggested approaches; Codex took a
+different route, extending the paper's determinant method. Claude then checked the
+statement against the papers and rebuilt the package independently.

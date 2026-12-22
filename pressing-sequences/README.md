@@ -8,10 +8,12 @@ that cycle can change which pressing orders succeed. Together they give the
 characterization asked about in the paper: a finite graph is edge indifferent over
 $\mathbb F_3$ exactly when it is acyclic.
 
-**Prior work.** Scott Schubr posted the same sign-switching argument, with a
-fuller classification, on Zenodo on 9 December 2026
-([doi:10.5281/zenodo.25029164](https://doi.org/10.5281/zenodo.25029164)).
-This package is an independent Lean proof.
+**Prior work.** [Scott Schubr](https://doi.org/10.5281/zenodo.25029164) gave the
+switching argument and a fuller classification on 9 December 2026.
+[Zixuan He's Theorem 1](https://worldresearchstate.com/research/papers/WRS-P008053/v/1/)
+covers forests and is dated 12 December.
+[Matthew Eucaristo's Lean proof](https://github.com/Matthew-Eucaristo/f3-forest-edge-indifference/commit/98ad9a27b87ff3a4395154af5b0c5c095691c0ac)
+is dated 14 December. This package is an independent Lean proof.
 
 Both results are in [PressingSequences.lean](PressingSequences.lean).
 
@@ -103,12 +105,12 @@ the four-vertex example on page 2 and rejects any library declaration that
 depends on axioms outside `propext`, `Classical.choice` and `Quot.sound`.
 [AXIOMS.txt](AXIOMS.txt) records its output. For a kernel replay including
 the imports, run `lake env leanchecker --fresh --verbose PressingSequences`.
-See [JOURNAL.md](JOURNAL.md) for proof development and AI disclosure.
+See [JOURNAL.md](JOURNAL.md) for how the proof was developed.
 
-## AI assistance
+## Who did what
 
-The diagonal switching argument for the forest direction was suggested by
-Claude (Anthropic) while scouting open questions. OpenAI Codex wrote the Lean
-proof, the converse and this text. Claude then checked the statement against
-the paper and rebuilt the package independently.
-Tomasz ran the experiment: he set the direction and quality bar and chose this problem from AI-suggested shortlists.
+Tomasz Hoogendijk chose this problem from an AI-generated shortlist, directed the
+project and decided to publish the result. The diagonal switching argument for the
+forest direction was suggested by Claude (Anthropic) while scouting open questions.
+OpenAI Codex wrote the Lean proof, the converse and this text. Claude then checked
+the statement against the paper and rebuilt the package independently.

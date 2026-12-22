@@ -10,9 +10,9 @@ Ma, Zhang and Du predict equality in the upper bound of
 $s,t$ are odd. Both examples satisfy the hypotheses and make the
 inequality strict.
 
-**Prior work.** The same weight-12 word at $p=37$ was found and checked in Lean
-earlier by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) (issue #44862, PR #44931) and lean4human, on
-18 December 2026. This package is an independent Lean proof.
+**Prior work.** The weight-12 word at $p=37$ was found and checked in Lean earlier, in
+[trureturing #44931](https://github.com/the-omega-institute/trureturing/pull/44931),
+merged on 16 December 2026, and by lean4human. This package is an independent Lean proof.
 
 | $p$ | $s$ | $t$ | $4p=s^2+27t^2$ | Word weight | $(p+2)/3$ |
 |---:|---:|---:|---|---:|---:|
@@ -67,10 +67,11 @@ The build prints the axiom dependencies of both theorems.
 'conjecture1_false_at_61' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-## AI assistance
+## Who did what
 
-The counterexample at 37 was found by Claude (Anthropic) while scouting open
-questions. OpenAI Codex wrote the Lean proof, found the second example at 61 and
-wrote this text. Claude then checked the statement against the paper,
-recomputed both codewords and rebuilt the package independently.
-Tomasz ran the experiment: he set the direction and quality bar and chose this problem from AI-suggested shortlists.
+Tomasz Hoogendijk chose this problem from an AI-generated shortlist, directed the
+project and decided to publish the result. The counterexample at 37 was found by
+Claude (Anthropic) while scouting open questions. OpenAI Codex wrote the Lean proof,
+found the second example at 61 and wrote this text. Claude then checked the
+statement against the paper, recomputed both codewords and rebuilt the package
+independently.

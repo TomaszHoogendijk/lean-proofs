@@ -26,7 +26,7 @@
       "title": "Unbounded strict adjacent reversals and a fixed three-letter law in Litt’s game",
       "type": "original-proof",
       "relationship": "other",
-      "note": "The proof developed here concerns arbitrarily many reversals as the word length varies. Earlier examples already exhibit multiple reversals. Searches of public preprints, repositories and registry records in December 2026 were incomplete. This provenance describes the origin of the proof and establishes no priority."
+      "note": "The proof developed here concerns arbitrarily many reversals as the word length varies. Earlier examples already exhibit multiple reversals. As far as the author knows, the unboundedness result is new. A search of arXiv, Palomar and GitHub on 22 December 2026 found no earlier proof. Such a search cannot rule one out."
     },
     {
       "title": "Finite-horizon win probabilities in Litt’s game",

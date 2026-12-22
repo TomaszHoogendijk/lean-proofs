@@ -1,14 +1,22 @@
 # lean-proofs
 
-Machine-checked Lean 4 proofs of problems listed in
-[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures),
-and of open questions from recent arXiv papers.
+I'm Tomasz Hoogendijk. I designed and run the AI research process behind these
+Lean 4 proofs. The questions come from
+[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) and
+recent arXiv papers.
+
+[Palomar](https://palomar-registry.org), a public proof registry, lists three
+proofs: [hat guessing](hat-guessing/) here, and
+[Litt's game](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/litt-game-palomar) and
+[the fashion game](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/fashion-game-palomar)
+in [palomar-proofs](https://github.com/TomaszHoogendijk/palomar-proofs).
+As far as I know, the last two are new results.
 
 ## Proofs
 
 | Problem | Result | Folder |
 | --- | --- | --- |
-| Proper hat guessing number of a complete graph minus an edge, [arXiv 2603.04909](https://arxiv.org/abs/2603.04909) Problem 7.4 (Adriaensen et al.) | For every n ≥ 3 the answer is **2n − 2**. As far as we know, the first complete end-to-end Lean proof of the official formal-conjectures statement (public 19 December 2026). Written proofs appeared shortly before: an AI-agent proof in [FlareZ123/sniper](https://github.com/FlareZ123/sniper) (9 December, Lean only partial) and a paper by Zixuan He on Zenodo (14 December, no Lean) | [hat-guessing/](hat-guessing/) |
+| Proper hat guessing number of a complete graph minus an edge, [arXiv 2603.04909](https://arxiv.org/abs/2603.04909) Problem 7.4 (Adriaensen et al.) | For every n ≥ 3 the answer is **2n − 2**. As far as I know, the first complete Lean proof of the Formal Conjectures statement (public 19 December 2026). It is not the first proof. Written proofs came earlier: an AI-agent proof in [FlareZ123/sniper](https://github.com/FlareZ123/sniper) (9 December, Lean only partial) and [Zixuan He's paper](https://worldresearchstate.com/research/papers/WRS-P009715/v/1/) (14 December, no Lean) | [hat-guessing/](hat-guessing/) |
 
 ## Lean proofs of recently answered questions
 
@@ -18,10 +26,10 @@ in each row and in each folder.
 
 | Paper | Result | Prior work | Folder |
 | --- | --- | --- | --- |
-| [arXiv 2612.19877](https://arxiv.org/abs/2612.19877) Conjecture 1 (Ma, Zhang, Du) | **Counterexample.** At p = 37 the binary double circulant cubic residue code has a codeword of weight 12, below the conjectured minimum distance 13 (a second one at p = 61: weight 14 < 21) | Same p = 37 counterexample in Lean by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) and lean4human, 18 December 2026 | [cubic-residue-codes/](cubic-residue-codes/) |
-| [arXiv 2612.12450](https://arxiv.org/abs/2612.12450) Question 1 (Cooper, Liming, Whitlatch) | **Yes.** Every finite forest is edge indifferent over F₃. With the paper's Proposition 4 (also formalized), a graph is edge indifferent over F₃ exactly when it is acyclic | Same switching argument on paper by Scott Schubr, [Zenodo](https://doi.org/10.5281/zenodo.25029164), 9 December 2026 | [pressing-sequences/](pressing-sequences/) |
-| [arXiv 2612.02794](https://arxiv.org/abs/2612.02794) Problem 8.4 (Schmidt, Tura) | **Yes, with the exact maximum.** A connected threshold graph on n vertices has at most ⌊(n+4)/6⌋ positive distance eigenvalues, and this is attained for every n ≥ 1 | Upper bound in Lean by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) (PR #39111, 3 December 2026). Ours adds a Lean proof that the maximum is attained for every n | [threshold-distance/](threshold-distance/) |
-| [arXiv 2611.34382](https://arxiv.org/abs/2611.34382) §5, Open Problem 3.13 of [arXiv 2508.02586](https://arxiv.org/abs/2508.02586) (Kılıç, Ravagnani, Salizzoni) | **FB(s, N+1, q) = 2N for every prime power q > 2**, including the even orders that were left open. | Written proof by Yongxian Zhang, [Zenodo](https://zenodo.org/records/24615133), 28 November 2026; Lean proof by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) (merged 19 December 2026). Ours also classifies all optimal matrices | [batch-codes-even-q/](batch-codes-even-q/) |
+| [arXiv 2612.19877](https://arxiv.org/abs/2612.19877) Conjecture 1 (Ma, Zhang, Du) | **Counterexample.** At p = 37 the binary double circulant cubic residue code has a codeword of weight 12, below the conjectured minimum distance 13 (a second one at p = 61: weight 14 < 21) | Same p = 37 counterexample in Lean by the-omega-institute/trureturing ([#44931](https://github.com/the-omega-institute/trureturing/pull/44931), merged 16 December 2026) and by lean4human | [cubic-residue-codes/](cubic-residue-codes/) |
+| [arXiv 2612.12450](https://arxiv.org/abs/2612.12450) Question 1 (Cooper, Liming, Whitlatch) | **Yes.** Every finite forest is edge indifferent over F₃. With the paper's Proposition 4 (also formalized), a graph is edge indifferent over F₃ exactly when it is acyclic | Same switching argument on paper by Scott Schubr, [Zenodo](https://doi.org/10.5281/zenodo.25029164), 9 December 2026; written proof for forests by [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P008053/v/1/), 12 December; Lean proof by [Matthew Eucaristo](https://github.com/Matthew-Eucaristo/f3-forest-edge-indifference/commit/98ad9a27b87ff3a4395154af5b0c5c095691c0ac), 14 December | [pressing-sequences/](pressing-sequences/) |
+| [arXiv 2612.02794](https://arxiv.org/abs/2612.02794) Problem 8.4 (Schmidt, Tura) | **Yes, with the exact maximum.** A connected threshold graph on n vertices has at most ⌊(n+4)/6⌋ positive distance eigenvalues, and this is attained for every n ≥ 1 | Upper bound in Lean by the-omega-institute/trureturing ([#39111](https://github.com/the-omega-institute/trureturing/pull/39111), 3 December 2026) and on paper by [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P003830/v/1/), 5 December. This project adds a Lean proof that the maximum is attained for every n. As far as I know, the short proof and its extension to other matrices are new | [threshold-distance/](threshold-distance/) |
+| [arXiv 2611.34382](https://arxiv.org/abs/2611.34382) §5, Open Problem 3.13 of [arXiv 2508.02586](https://arxiv.org/abs/2508.02586) (Kılıç, Ravagnani, Salizzoni) | **FB(s, N+1, q) = 2N for every prime power q > 2**, including the even orders that were left open. | Written proof by Yongxian Zhang, [Zenodo](https://zenodo.org/records/24615133), 28 November 2026; Lean proof by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) (merged 19 December 2026). Zhang's proof already describes all optimal matrices. This project proves that description in Lean, in both directions | [batch-codes-even-q/](batch-codes-even-q/) |
 
 `#print axioms` reports only the three standard axioms for all four.
 
@@ -50,16 +58,14 @@ apart from filling in the answer and the proof. The whole proof is also in
 [hat-guessing/README.md](hat-guessing/README.md), and the discovery process is in
 [hat-guessing/JOURNAL.md](hat-guessing/JOURNAL.md).
 
-## AI assistance
+## Who did what
 
-I ran this as an experiment: can today's AI resolve genuine open research
-questions? I set the direction and quality bar, chose which problems to pursue,
-and had different AI systems check each other. Claude and ChatGPT shortlisted
-problems, OpenAI Codex wrote machine-checked Lean proofs, and Claude verified
-them independently, supplying the key idea in two cases. Result: as far as we know, the first
-complete Lean proof of a problem left open in a 2026 paper (hat guessing),
-plus independent Lean proofs of four recent questions that others had
-answered first. The mathematics is the AI's; the orchestration is mine.
+I designed the process, chose which problems to pursue, decided when to redirect
+or stop a run and chose what to publish. Each Lean statement is also checked
+against its source, because a valid proof can still answer the wrong question.
+Claude and ChatGPT helped shortlist problems. Codex developed most arguments and
+wrote the Lean proofs. The page of each project names further contributions and
+checks.
 
 Files carrying the "Formal Conjectures Authors" header are derived from
 formal-conjectures and remain under its Apache-2.0 licence.

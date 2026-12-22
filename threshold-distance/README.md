@@ -6,9 +6,16 @@ $$\boxed{\left\lfloor\frac{n+4}{6}\right\rfloor}.$$
 
 This answers [Problem 8.4 of Dionatan R. Schmidt and Fernando C. Tura](https://arxiv.org/html/2612.02794#S8.Thmtheorem4), *The inertia of the distance matrix of threshold graphs*, arXiv:2612.02794v1.
 
-**Prior work.** The upper bound was proved in Lean earlier by [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing)
-(PR #39111, merged 3 December 2026). This package is an independent proof; its
-addition is a Lean proof that the maximum is attained for every $n\ge1$.
+**Prior work.** The upper bound was already proved in
+[trureturing #39111](https://github.com/the-omega-institute/trureturing/pull/39111),
+merged on 3 December 2026, and in
+[Zixuan He's preprint of 5 December](https://worldresearchstate.com/research/papers/WRS-P003830/v/1/).
+Attainment at every order follows from that bound, Schmidt and Tura's Example 6.9(b)
+and Lemma 7.1, with the small orders handled separately. This project proves
+attainment in Lean. As far as I know, the short prefix-sum proof below is new, and so
+is its extension to real symmetric zero-diagonal matrices with each column constant
+above the diagonal in some ordering, with constants in $[1,2]$
+([`Prefix.upper`](ThresholdDistance/Prefix.lean)).
 
 **No results from the paper are assumed.** There are two Lean proofs of the upper bound. The short proof below works directly with prefix sums. The [signature proof](SIGNATURE.md) establishes the positive-index identity in [equation (6.4)](https://arxiv.org/html/2612.02794#S6.E4) and handles all pivots exactly. The reduction proved here concerns the positive index at $\lambda=0$.
 
@@ -80,11 +87,11 @@ lake env lean ThresholdDistance.lean
 
 The project pins Lean 4.34.1 in [lean-toolchain](lean-toolchain) and Mathlib revision [d13f23b](https://github.com/leanprover-community/mathlib4/commit/d13f23b723b8a846827a245b89c10fc7d3f11612) in [lake-manifest.json](lake-manifest.json). [JOURNAL.md](JOURNAL.md) records the development and corrections.
 
-## AI assistance
+## Who did what
 
-Claude (Anthropic) proposed the target while scouting, with a computer check up
-to 160 vertices and a proof sketch for the tridiagonal route. OpenAI Codex found
-and repaired gaps in that sketch, found the shorter prefix-sum proof itself, and
-wrote the Lean code and this text. Claude then checked the statement against the
-paper and rebuilt the package independently. Tomasz ran the experiment: he set
-the direction and quality bar and chose this problem from AI-suggested shortlists.
+Tomasz Hoogendijk chose this problem from an AI-generated shortlist, directed the
+project and decided to publish the result. Claude (Anthropic) proposed the target
+while scouting, with a computer check up to 160 vertices and a proof sketch for the
+tridiagonal route. OpenAI Codex found and repaired gaps in that sketch, found the
+shorter prefix-sum proof itself, and wrote the Lean code and this text. Claude then
+checked the statement against the paper and rebuilt the package independently.

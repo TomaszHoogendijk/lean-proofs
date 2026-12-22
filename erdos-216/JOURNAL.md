@@ -1,4 +1,4 @@
-> **AI disclosure:** the proof, the Lean code and this text were written by an AI (OpenAI Codex). "I"/"we" in the text refers to the AI. Tomasz ran the experiment: he set the direction and quality bar and chose this problem from AI-suggested shortlists. Claude (Anthropic) checked that the theorem matches the upstream statement and compiled it. This is a first Lean proof of a known result listed under Erdős #216, not a solution of an open problem.
+> **AI disclosure:** the proof, the Lean code and this text were written by an AI (OpenAI Codex). "I"/"we" in the text refers to the AI. Tomasz Hoogendijk chose this problem from an AI-generated shortlist, directed the project and decided to publish the result. Claude (Anthropic) checked that the theorem matches the upstream statement and compiled it. This is a Lean proof of a known result, the empty convex quadrilateral variant of Erdős #216. It is not a solution of an open problem.
 
 # Learning journal · 216
 

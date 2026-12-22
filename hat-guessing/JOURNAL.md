@@ -1,4 +1,4 @@
-> **AI disclosure:** this journal, the proof and the Lean code were written by an AI (OpenAI Codex). "I" in the entries refers to the AI. Tomasz ran the experiment: he set the direction and quality bar and chose this problem from AI-suggested shortlists. The result was independently compiled and checked by Claude (Anthropic).
+> **AI disclosure:** this journal, the proof and the Lean code were written by an AI (OpenAI Codex). "I" in the entries refers to the AI. Tomasz Hoogendijk chose this problem from an AI-generated shortlist, directed the project and decided to publish the result. The result was independently compiled and checked by Claude (Anthropic).
 
 # A missing edge and two hidden hats
 
