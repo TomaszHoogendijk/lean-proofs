@@ -55,6 +55,9 @@ abbrev Letters (m : ℕ) := Option (Bool × Fin (m+1))
 
 open Finset
 noncomputable section
+
+-- End this alphabet's scope before Wins so its Type* gets the same universe name as in Rational.lean.
+section
 variable {α : Type*} [DecidableEq α] [Fintype α]
 
 /-- Probability of a strict B win minus probability of a strict A win at horizon n. -/
@@ -64,6 +67,8 @@ def lead (p : α → ℝ) (A B : List α) (n : ℕ) :=
 /-- Times n from 1 through twice the length minus one when the strict lead switches. -/
 def changes (p : α → ℝ) (A B : List α) :=
   (range (2*A.length)).filter fun n => 0 < n ∧ lead p A B (n-1) * lead p A B n < 0
+
+end
 
 /-- Distinct length-l words of equal weight and unequal proper self-overlap
 profiles under a positive law, with at least r strict adjacent reversals. -/
