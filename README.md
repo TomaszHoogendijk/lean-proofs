@@ -3,8 +3,9 @@
 > This branch is the snapshot for version 2 of the Palomar entry on
 > [hat guessing](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000319).
 > The Lean files of that proof are the same as in version 1. Only the texts about earlier
-> work are corrected. Four folders are left out here, because Palomar asks for Lean's
-> `module` header in every file. They are on the
+> work are corrected. Six folders are left out here: four that don't have Lean's `module`
+> header in every file, which Palomar asks for, and the two that are registered from
+> [palomar-proofs](https://github.com/TomaszHoogendijk/palomar-proofs). All of them are on the
 > [main branch](https://github.com/TomaszHoogendijk/lean-proofs).
 
 I'm Tomasz Hoogendijk. I designed and run the AI research process behind these
