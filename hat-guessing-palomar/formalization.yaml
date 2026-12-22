@@ -26,16 +26,30 @@ project:
   license: "Apache-2.0"
 
 sources:
-  - title: "Proof that the proper hat guessing number of K_n minus an edge equals 2n - 2 for all n >= 3"
-    type: "original-proof"
-    relationship: "other"
+  - title: "Proper hat guessing on complete graphs with one missing edge"
+    contributors:
+      - name: "Agent 67, FlareZ123/sniper"
+        role: "AI agent that wrote the solution"
+    id: "https://github.com/FlareZ123/sniper/blob/1470fd8a86dc3060a0b62fd7997f241ac678cf2c/problems/proper-hat-guessing-near-complete/results/proper-hat-guessing-near-complete.md"
+    type: "other"
+    relationship: "independently-proves"
     note: >-
-      First presented in this repository. We searched on 19 December 2026 (arXiv listings and
-      citations of arXiv:2603.04909, the formal-conjectures issues and pull requests, the Palomar
-      registry, MathWorld and general web search) and found no proof for general n. Finite cases
-      were known before: n = 3 (the path on three vertices, Lemma 4.1 of the paper), n = 4
-      (integer programming, in the paper) and n = 5 to 8 (computer search by M. Protti, 2026,
-      as listed on MathWorld). Novelty beyond this search is not established.
+      Written solution for every n >= 3, dated 9 December 2026. The Lean part of that project is
+      incomplete. I identified this earlier written solution after completing the Lean proof. My
+      search on 19 December 2026 had missed it.
+    author_endorsement: "not-contacted"
+  - title: "Proper hat guessing on a complete graph with one missing edge"
+    authors:
+      - "Zixuan He"
+    id: "https://worldresearchstate.com/research/papers/WRS-P009715/v/1/"
+    type: "paper"
+    location: "Theorem 1"
+    relationship: "independently-proves"
+    note: >-
+      Written proof dated 14 December 2026, first posted as doi:10.5281/zenodo.25214581, since
+      removed there. I identified this earlier written solution after completing the Lean proof.
+      My search on 19 December 2026 had missed it.
+    author_endorsement: "not-contacted"
   - title: "Hat guessing with proper colorings"
     authors:
       - "Sam Adriaensen"
@@ -54,6 +68,9 @@ sources:
     note: >-
       Defines the game and poses the problem. The paper states that the value is 2n - 3 or
       2n - 2. The Lean proof here does not use the paper's results; it proves both bounds.
+      Finite cases were known before: n = 3 (the path on three vertices, Lemma 4.1 of the paper),
+      n = 4 (integer programming, in the paper) and n = 5 to 8 (computer search by M. Protti,
+      2026, as listed on MathWorld).
     author_endorsement: "not-contacted"
   - title: "google-deepmind/formal-conjectures, FormalConjectures/Arxiv/2603.04909/ProperHatGuessing.lean"
     id: "https://github.com/google-deepmind/formal-conjectures/blob/a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e/FormalConjectures/Arxiv/2603.04909/ProperHatGuessing.lean"
@@ -64,7 +81,18 @@ sources:
       properHatGuessingNumber and completeGraphMinusEdge and the theorem statement in
       Challenge.lean are copied verbatim from this file at the pinned commit.
 
-related_formalizations: []
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/a951c5bc9fcfe19d16594949ef1fd3ee9ab6de6e/FormalConjectures/Arxiv/2603.04909/ProperHatGuessing.lean"
+    relationship: "builds-on"
+    note: >-
+      Supplied the Lean definitions and the problem statement. Challenge.lean copies them
+      verbatim. The file states the theorem without a proof.
+  - id: "https://github.com/synsis/CanonLeanBridge/blob/be79cefda7d039c50276c1a0aa931d1bced751fa/discharges/Arxiv_2603_04909_ProperHatGuessing.lean"
+    relationship: "independent"
+    note: >-
+      Another complete Lean proof of the same problem, with a commit timestamp of 19 December
+      2026, 19:08 UTC. The proof registered here was linked publicly that day at 03:22 UTC, in
+      https://github.com/google-deepmind/formal-conjectures/issues/10809.
 
 classification:
   arxiv: ["math.CO"]

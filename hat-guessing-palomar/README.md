@@ -18,5 +18,10 @@ lake build
 lake comparator --config comparator.json
 ```
 
-The proof was produced by an AI agent (OpenAI Codex) and independently recompiled and
-reviewed with Claude. See `formalization.yaml` for the full account.
+The result itself was known: written proofs dated 9 and 14 December 2026 came first. They are
+listed under `sources` in `formalization.yaml`. As far as I know, this is the first complete
+Lean proof of the statement.
+
+I chose the problem, directed the work and decided to publish it. An AI agent (OpenAI Codex)
+developed the argument and wrote the proof, which was independently recompiled and reviewed
+with Claude. See `formalization.yaml` for the full account.
