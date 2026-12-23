@@ -1,5 +1,6 @@
 name = "FreimanPigarev"
 defaultTargets = ["FreimanPigarev"]
+allowNonModules = true
 
 [leanOptions]
 autoImplicit = false

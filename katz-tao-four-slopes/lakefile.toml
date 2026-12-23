@@ -1,5 +1,6 @@
 name = "KatzTaoFourSlopes"
 defaultTargets = ["KatzTaoFourSlopes"]
+allowNonModules = true
 
 [leanOptions]
 autoImplicit = false
