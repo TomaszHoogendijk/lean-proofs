@@ -1,0 +1,33 @@
+def KT.graphDiff.{u_1} : {G : Type u_1} → [AddCommGroup G] → [DecidableEq G] → Finset (G × G) → Finset G :=
+fun {G} [AddCommGroup G] [DecidableEq G] E => Finset.image (fun p => p.1 - p.2) E
+def KT.graphSum.{u_1} : {G : Type u_1} → [AddCommGroup G] → [DecidableEq G] → Finset (G × G) → Finset G :=
+fun {G} [AddCommGroup G] [DecidableEq G] E => Finset.image (fun p => p.1 + p.2) E
+def KT.graphSum2.{u_1} : {G : Type u_1} → [AddCommGroup G] → [DecidableEq G] → Finset (G × G) → Finset G :=
+fun {G} [AddCommGroup G] [DecidableEq G] E => Finset.image (fun p => p.1 + 2 • p.2) E
+def KT.IsAdmissible3c : ℝ → Prop :=
+fun c =>
+  ∀ (A B : Finset ℝ),
+    ∀ E ⊆ A ×ˢ B,
+      ↑(KT.graphDiff E).card ≤ max (↑A.card) (max (↑B.card) (max ↑(KT.graphSum E).card ↑(KT.graphSum2 E).card)) ^ c
+def KT.C_3c : ℝ :=
+sInf {c | KT.IsAdmissible3c c}
+KT.main_statement : (∀ {G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A B : Finset G),
+    ∀ E ⊆ A ×ˢ B,
+      ↑(KT.graphDiff E).card ^ 224 ≤
+        ↑A.card ^ 108 * ↑B.card ^ 116 * ↑(KT.graphSum E).card ^ 109 * ↑(KT.graphSum2 E).card ^ 58) ∧
+  (∀ {G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A B : Finset G),
+      ∀ E ⊆ A ×ˢ B,
+        ↑(KT.graphDiff E).card ≤
+          max (↑A.card) (max (↑B.card) (max ↑(KT.graphSum E).card ↑(KT.graphSum2 E).card)) ^ (391 / 224)) ∧
+    BddBelow {c | KT.IsAdmissible3c c} ∧ 1 ≤ KT.C_3c ∧ KT.C_3c ≤ 391 / 224 ∧ KT.C_3c < 7 / 4
+@KT.entropy_391 : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (μ0 : KT.FinDist (G × G)),
+  KT.DiffInj μ0 →
+    (224 * μ0.H fun e => e.1 - e.2) ≤
+      (108 * μ0.H Prod.fst + 116 * μ0.H Prod.snd + 109 * μ0.H fun e => e.1 + e.2) + 58 * μ0.H fun e => e.1 + 2 • e.2
+'KT.main_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KT.entropy_391' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KT.card_bound_391' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KT.max_bound_391' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KT.one_le_C_3c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KT.C_3c_le_391' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KT.C_3c_lt_seven_fourths' depends on axioms: [propext, Classical.choice, Quot.sound]

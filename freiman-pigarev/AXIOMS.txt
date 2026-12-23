@@ -1,0 +1,13 @@
+def FP.MainStatement : Prop :=
+∀ {G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A : Finset G),
+  2 ≤ A.card → ↑(A - A).card ≤ ↑(A + A).card ^ (4 / 3 - 1 / 912)
+def FP.IsAdmissible3e : ℝ → Prop :=
+fun C => ∀ (A : Finset ℤ), A.Nonempty → ↑(A - A).card ≤ ↑(A + A).card ^ C
+def FP.C_3e : ℝ :=
+sInf {C | FP.IsAdmissible3e C}
+fun {G} [AddCommGroup G] [DecidableEq G] =>
+  FP.main_theorem : ∀ {G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A : Finset G),
+  2 ≤ A.card → ↑(A - A).card ≤ ↑(A + A).card ^ (4 / 3 - 1 / 912)
+FP.C_3e_bounds : 1 ≤ FP.C_3e ∧ FP.C_3e ≤ 4 / 3 - 1 / 912 ∧ FP.C_3e < 4 / 3
+'FP.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FP.C_3e_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,8 +2,9 @@
 
 I'm Tomasz Hoogendijk. I designed and run the AI research process behind these
 Lean 4 proofs. The questions come from
-[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) and
-recent arXiv papers.
+[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures),
+recent arXiv papers and
+[Tao's list of optimization constants](https://teorth.github.io/optimizationproblems/).
 
 [Palomar](https://palomar-registry.org), a public proof registry, lists three
 proofs: [hat guessing](hat-guessing/) here, and
@@ -11,6 +12,19 @@ proofs: [hat guessing](hat-guessing/) here, and
 [the fashion game](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/fashion-game-palomar)
 in [palomar-proofs](https://github.com/TomaszHoogendijk/palomar-proofs).
 As far as I know, the last two are new results.
+
+## Improved bounds
+
+These two proofs, from 23 December 2026, lower exponents that had stood since
+1973 and 1999. Lean checks both bounds in full. No human mathematician has
+checked them yet.
+
+| Problem | Result | Folder |
+| --- | --- | --- |
+| Sums and differences of one set, constant [3e](https://teorth.github.io/optimizationproblems/constants/3e.html) in Tao's list | For every finite set $A$ with at least two elements in an abelian group, $\lvert A-A\rvert\le\lvert A+A\rvert^{4/3-1/912}$. The exponent 4/3 is due to Freiman and Pigarev (1973). As far as I know, this result is new | [freiman-pigarev/](freiman-pigarev/) |
+| Four-slope Katz–Tao sum–difference constant, constant [3c](https://teorth.github.io/optimizationproblems/constants/3c.html) in Tao's list | $\lvert A\stackrel{E}{-}B\rvert\le\max(\lvert A\rvert,\lvert B\rvert,\lvert A\stackrel{E}{+}B\rvert,\lvert A\stackrel{E}{+}2B\rvert)^{391/224}$ for every set of pairs $E\subseteq A\times B$ in an abelian group, so $C_{3c}\le391/224\lt 7/4$. The exponent 7/4 is due to Katz and Tao (1999). As far as I know, this result is new | [katz-tao-four-slopes/](katz-tao-four-slopes/) |
+
+`#print axioms` reports only the three standard axioms for both.
 
 ## Proofs
 
@@ -64,8 +78,9 @@ I designed the process, chose which problems to pursue, decided when to redirect
 or stop a run and chose what to publish. Each Lean statement is also checked
 against its source, because a valid proof can still answer the wrong question.
 Claude and ChatGPT helped shortlist problems. Codex developed most arguments and
-wrote the Lean proofs. The page of each project names further contributions and
-checks.
+wrote most Lean proofs. For the two improved bounds, ChatGPT found the proofs and
+Claude wrote the Lean proofs. The page of each project names further contributions
+and checks.
 
 Files carrying the "Formal Conjectures Authors" header are derived from
 formal-conjectures and remain under its Apache-2.0 licence.
