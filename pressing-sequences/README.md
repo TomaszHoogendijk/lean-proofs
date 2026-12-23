@@ -40,21 +40,18 @@ on the zero matrix.
 
 [Switching.lean](PressingSequences/Switching.lean) proves the result on any finite
 vertex type. For two realizations $G,G'$, give each edge $xy$ the sign
-$r_{xy}=G'_{xy}G_{xy}$. Each nonzero element of $\mathbb F_3$ is its own inverse.
+$`r_{xy}=G'_{xy}G_{xy}`$. Each nonzero element of $\mathbb F_3$ is its own inverse.
 
 1. Delete an edge $uv$ and find signs $d_x$ on the smaller forest by induction.
    The edge is a bridge, so $u$ and $v$ now lie in different components.
    Multiply every sign in the component of $u$ by $r_{uv}d_ud_v$.
    This restores $d_ud_v=r_{uv}$ and preserves all previous edge products.
    With no edges, take every sign to be $1$.
-2. With $D=\operatorname{diag}(d)$ we have $G'=DGD$. This holds on edges by
+2. With $D=\mathrm{diag}(d)$ we have $G'=DGD$. This holds on edges by
    construction, on nonedges by vanishing, and on the diagonal since $d_x^2=1$.
 3. Pressing $v$ commutes with the switch. Indeed, the correction term transforms as
 
-   $$
-   \frac{(d_xd_vG_{xv})(d_yd_vG_{yv})}{d_v^2G_{vv}}
-   =d_xd_y\frac{G_{xv}G_{yv}}{G_{vv}}.
-   $$
+   $`\dfrac{(d_xd_vG_{xv})(d_yd_vG_{yv})}{d_v^2G_{vv}}=d_xd_y\dfrac{G_{xv}G_{yv}}{G_{vv}}`$.
 
    Thus after every prefix the same $D$ relates the matrices. Their diagonal
    entries agree, and switching twice returns the original matrix.

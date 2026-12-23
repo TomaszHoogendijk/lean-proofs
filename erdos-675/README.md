@@ -50,7 +50,7 @@ squarefreeness persists.
 positive, $M\ge 1$ and $B\ge Y\ge 1$. For a candidate $s$ and a position
 $1\le a\le n$ we have
 
-$$0<a+Ms\le n+MX=n+MYB\le nB+MYB=B^2.$$
+$$0\lt a+Ms\le n+MX=n+MYB\le nB+MYB=B^2.$$
 
 Consequently any prime $q>Y$ whose square divides such a value satisfies
 $q\le B$. The positivity on the left matters because every prime square

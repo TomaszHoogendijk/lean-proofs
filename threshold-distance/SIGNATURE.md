@@ -36,7 +36,7 @@ $$F(x,z)=-\sum_v c_{j(v)}\left(x_v-\frac{z_{j(v)}}{c_{j(v)}}\right)^2+Z(z),$$
 
 $$Z(z)=\sum_i\frac{b_i}{c_i}z_i^2-\sum_i\sigma_i(\Delta z_i)^2.$$
 
-The vertex squares contribute no positive directions. Set $z_i=\theta_i\sqrt{c_i}\,u_i$ with $\theta_1=1$ and $\theta_{i+1}=\sigma_i\theta_i$. The coefficient of $u_i^2$ is $b_i-c_i(\sigma_{i-1}+\sigma_i)$ with $\sigma_0=0$. This subtracts two at each endpoint and zero elsewhere. Each adjacent cross term has coefficient $2\sqrt 2$. Consequently $Z(z)=u^T S_0 u$, giving
+The vertex squares contribute no positive directions. Set $`z_i=\theta_i\sqrt{c_i}\,u_i`$ with $\theta_1=1$ and $\theta_{i+1}=\sigma_i\theta_i$. The coefficient of $u_i^2$ is $b_i-c_i(\sigma_{i-1}+\sigma_i)$ with $\sigma_0=0$. This subtracts two at each endpoint and zero elsewhere. Each adjacent cross term has coefficient $2\sqrt 2$. Consequently $Z(z)=u^T S_0 u$, giving
 
 $$i_+(D)+(h-1)=i_+(S_0).$$
 
@@ -46,13 +46,17 @@ $$i_+(D)+(h-1)=i_+(S_0).$$
 
 Process $a$ from left to right with an incoming correction $\delta$, initially 0. Put $d=a_j-\delta$. For $d\ne0$ the identity
 
-$$d u^2+2\sqrt 2\,uv=d\left(u+\frac{\sqrt 2}{d}v\right)^2-\frac2d v^2$$
+```math
+d u^2+2\sqrt 2\,uv=d\left(u+\frac{\sqrt 2}{d}v\right)^2-\frac2d v^2
+```
 
 counts one positive direction if $d>0$ and sets the next correction to $2/d$.
 
 A final zero pivot contributes nothing. At any earlier zero, take the next coordinate too. If $a_{j+1}$ is its diagonal and $w$ the coordinate after it (zero at the boundary), the terms involving the pair are
 
-$$2\sqrt2\,uv+a_{j+1}v^2+2\sqrt2\,vw=2\sqrt2\left(u+\frac{a_{j+1}}{2\sqrt2}v+w\right)v.$$
+```math
+2\sqrt2\,uv+a_{j+1}v^2+2\sqrt2\,vw=2\sqrt2\left(u+\frac{a_{j+1}}{2\sqrt2}v+w\right)v.
+```
 
 The pair has one positive and one negative direction. Count the positive direction at the second entry, then restart with $\delta=0$. This is an exact elimination, including the edge to $w$. [Elimination.lean](ThresholdDistance/Elimination.lean) and [Tridiagonal.lean](ThresholdDistance/Tridiagonal.lean) prove that the resulting count $P$ equals $i_+(S_0)$.
 

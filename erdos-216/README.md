@@ -55,8 +55,8 @@ This function preserves weighted averages with weights summing to one.
 The set consisting of $v$ and all points with $f>0$ is convex. Indeed,
 an open segment between two such points has positive values unless
 both endpoints are $v$. This set contains $v,a,b$ and omits $u$.
-Consequently $u\notin H(\{v,a,b\})$. Interchanging $u$ and $v$ in
-this argument proves $v\notin H(\{u,a,b\})$ as well.
+Consequently $u\notin H(\lbrace v,a,b\rbrace)$. Interchanging $u$ and $v$ in
+this argument proves $v\notin H(\lbrace u,a,b\rbrace)$ as well.
 
 ### What the vertex test buys us
 
@@ -68,7 +68,7 @@ and the hull of the finite vertex set is already closed, so the closure
 in that theorem is unnecessary here.
 
 It follows that for $x\in S$, the point $x$ is a vertex exactly when
-$x\notin H(S\setminus\{x\})$. In one direction, an extreme point of
+$x\notin H(S\setminus\lbrace x\rbrace)$. In one direction, an extreme point of
 $H(S)$ lying in this smaller hull would still be extreme in the smaller
 hull, hence would belong to its generating set, which excludes $x$.
 In the other direction, if $x$ were not a vertex, all the vertices
@@ -94,7 +94,7 @@ vertices belong to $P$.
 In the last two cases let $u,v$ be the unmarked points. Each marked
 point has nonzero determinant with respect to the line $uv$, since no
 three original points are collinear. Among the three signs, two agree.
-Call their points $a,b$, and keep $Q=\{u,v,a,b\}$. The determinant
+Call their points $a,b$, and keep $Q=\lbrace u,v,a,b\rbrace$. The determinant
 test makes $u,v$ vertices of $H(Q)$. The marked vertices $a,b$ stay
 vertices because deleting points can only shrink the hull of the
 others. The one omitted point was a vertex of the full hull, so it

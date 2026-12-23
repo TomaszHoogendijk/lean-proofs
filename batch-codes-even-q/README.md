@@ -3,7 +3,7 @@
 **Yes.** For every prime power $q>2$ and $s\ge 1$,
 
 $$
-\operatorname{FB}(s,N+1,q)=2N,\qquad N=\frac{q^s-1}{q-1}.
+\mathrm{FB}(s,N+1,q)=2N,\qquad N=\frac{q^s-1}{q-1}.
 $$
 
 This includes the even orders $q\ge4$ and dimensions $s\ge3$ left open in [§5 of arXiv:2611.34382v1](https://arxiv.org/abs/2611.34382v1), settling the remaining case of [Open Problem 3.13](https://arxiv.org/pdf/2508.02586v2#page=10). The known binary case is outside this formalization.
