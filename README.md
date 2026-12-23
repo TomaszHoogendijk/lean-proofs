@@ -15,16 +15,17 @@ As far as I know, the last two are new results.
 
 ## Improved bounds
 
-These two proofs, from 23 December 2026, lower exponents that had stood since
-1973 and 1999. Lean checks both bounds in full. No human mathematician has
+These three proofs, from 23 December 2026, lower exponents that had stood since
+1973 and 1999. Lean checks all three bounds in full. No human mathematician has
 checked them yet.
 
 | Problem | Result | Folder |
 | --- | --- | --- |
 | Sums and differences of one set, constant [3e](https://teorth.github.io/optimizationproblems/constants/3e.html) in Tao's list | For every finite set $A$ with at least two elements in an abelian group, $\lvert A-A\rvert\le\lvert A+A\rvert^{4/3-1/912}$. The exponent 4/3 is due to Freiman and Pigarev (1973). As far as I know, this result is new | [freiman-pigarev/](freiman-pigarev/) |
+| Sums and differences of one set, the reverse direction, noted on the page of constant [3e](https://teorth.github.io/optimizationproblems/constants/3e.html) in Tao's list | For every finite set $A$ with at least two elements in an abelian group, $\lvert A+A\rvert\le\lvert A-A\rvert^{4/3-106/66495}$. The exponent 4/3 is due to Freiman and Pigarev (1973). As far as I know, this result is new | [freiman-pigarev-reverse/](freiman-pigarev-reverse/) |
 | Four-slope Katz–Tao sum–difference constant, constant [3c](https://teorth.github.io/optimizationproblems/constants/3c.html) in Tao's list | $\lvert A\stackrel{E}{-}B\rvert\le\max(\lvert A\rvert,\lvert B\rvert,\lvert A\stackrel{E}{+}B\rvert,\lvert A\stackrel{E}{+}2B\rvert)^{391/224}$ for every set of pairs $E\subseteq A\times B$ in an abelian group, so $C_{3c}\le391/224\lt 7/4$. The exponent 7/4 is due to Katz and Tao (1999). As far as I know, this result is new | [katz-tao-four-slopes/](katz-tao-four-slopes/) |
 
-`#print axioms` reports only the three standard axioms for both.
+`#print axioms` reports only the three standard axioms for all three.
 
 ## Proofs
 
@@ -78,7 +79,7 @@ I designed the process, chose which problems to pursue, decided when to redirect
 or stop a run and chose what to publish. Each Lean statement is also checked
 against its source, because a valid proof can still answer the wrong question.
 Claude and ChatGPT helped shortlist problems. Codex developed most arguments and
-wrote most Lean proofs. For the two improved bounds, ChatGPT found the proofs and
+wrote most Lean proofs. For the three improved bounds, ChatGPT found the proofs and
 Claude wrote the Lean proofs. The page of each project names further contributions
 and checks.
 

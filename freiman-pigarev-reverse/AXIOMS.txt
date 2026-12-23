@@ -1,0 +1,22 @@
+def FP.ReverseStatement : Prop :=
+∀ {G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A : Finset G),
+  2 ≤ A.card → ↑(A + A).card ≤ ↑(A - A).card ^ (4 / 3 - 106 / 66495)
+def FP.Reverse2Statement : Prop :=
+∀ {G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A : Finset G),
+  2 ≤ A.card → ↑(A + A).card ≤ ↑(A - A).card ^ (4 / 3 - 2 / 1377)
+def FP.IsAdmissible3eRev : ℝ → Prop :=
+fun C => ∀ (A : Finset ℤ), A.Nonempty → ↑(A + A).card ≤ ↑(A - A).card ^ C
+def FP.C_3e_rev : ℝ :=
+sInf {C | FP.IsAdmissible3eRev C}
+fun {G} [AddCommGroup G] [DecidableEq G] =>
+  FP.reverse_theorem : ∀ {G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A : Finset G),
+  2 ≤ A.card → ↑(A + A).card ≤ ↑(A - A).card ^ (4 / 3 - 106 / 66495)
+FP.C_3e_rev_bounds : 1 ≤ FP.C_3e_rev ∧ FP.C_3e_rev ≤ 4 / 3 - 106 / 66495 ∧ FP.C_3e_rev < 4 / 3
+fun {G} [AddCommGroup G] [DecidableEq G] =>
+  FP.rev2_theorem : ∀ {G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A : Finset G),
+  2 ≤ A.card → ↑(A + A).card ≤ ↑(A - A).card ^ (4 / 3 - 2 / 1377)
+FP.C_3e_rev_bounds2 : 1 ≤ FP.C_3e_rev ∧ FP.C_3e_rev ≤ 4 / 3 - 2 / 1377 ∧ FP.C_3e_rev < 4 / 3
+'FP.reverse_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FP.C_3e_rev_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FP.rev2_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FP.C_3e_rev_bounds2' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -6,7 +6,7 @@ For every finite set $A$ with at least two elements in an abelian group,
 \boxed{\lvert A-A\rvert\le\lvert A+A\rvert^{4/3-1/912}}.
 ```
 
-Here $A+A$ is the set of all sums $a+b$ and $A-A$ the set of all differences $a-b$ with $a,b\in A$. For example, $A=\lbrace 0,1,3\rbrace$ has six sums and seven differences. The exponent is $4/3-1/912=405/304\approx1.33224$. Freiman and Pigarev proved the bound with exponent $4/3$ in 1973.
+Here $A+A$ is the set of all sums $a+b$ and $A-A$ the set of all differences $a-b$ with $a,b\in A$. For example, $A=\lbrace 0,1,3\rbrace$ has six sums and seven differences. The exponent is $4/3-1/912=405/304\approx1.33224$. Freiman and Pigarev proved the bound with exponent $4/3$ in 1973. The reverse direction, $\lvert A+A\rvert\le\lvert A-A\rvert^{4/3-106/66495}$, is in [freiman-pigarev-reverse](../freiman-pigarev-reverse/).
 
 For finite nonempty sets of integers, the least exponent that always works is constant 3e of [Tao's list of optimization constants](https://teorth.github.io/optimizationproblems/constants/3e.html), Problem 6.43 of [arXiv 2511.02864](https://arxiv.org/abs/2511.02864). On 23 December 2026 the list gives $4/3$ as the best upper bound and about $1.2726$ as the best lower bound. This folder proves $C_{3e}\le4/3-1/912\lt 4/3$.
 
