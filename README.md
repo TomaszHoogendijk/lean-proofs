@@ -6,11 +6,15 @@ Lean 4 proofs. The questions come from
 recent arXiv papers and
 [Tao's list of optimization constants](https://teorth.github.io/optimizationproblems/).
 
-[Palomar](https://palomar-registry.org), a public proof registry, lists three
-proofs: [hat guessing](hat-guessing/) here, and
-[Litt's game](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/litt-game-palomar) and
-[the fashion game](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/fashion-game-palomar)
-in [palomar-proofs](https://github.com/TomaszHoogendijk/palomar-proofs).
+[Palomar](https://palomar-registry.org), a public proof registry, lists six
+proofs: [hat guessing](hat-guessing/) here, and five in
+[palomar-proofs](https://github.com/TomaszHoogendijk/palomar-proofs). Three of those are the
+improved bounds from the next section,
+[sums and differences of one set](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/freiman-pigarev-palomar),
+[the reverse direction](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/freiman-pigarev-reverse-palomar) and
+[the four-slope constant](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/katz-tao-four-slopes-palomar).
+The other two are [Litt's game](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/litt-game-palomar) and
+[the fashion game](https://github.com/TomaszHoogendijk/palomar-proofs/tree/main/fashion-game-palomar).
 As far as I know, the last two are new results.
 
 ## Improved bounds
