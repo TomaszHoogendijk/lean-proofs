@@ -1,0 +1,33 @@
+def AK.RealStatement : Prop :=
+∃ R,
+  -1 ∉ R ∧
+    ∀ (E : Finset (ℝ × ℝ)),
+      ↑(Finset.image (fun p => p.1 - p.2) E).card ≤
+        ↑(R.sup fun r => (Finset.image (fun p => p.1 + ↑r * p.2) E).card) ^ 1.6722837
+def AK.IntegerStatement : Prop :=
+∃ V,
+  (∀ v ∈ V, v.1 + v.2 ≠ 0) ∧
+    ∀ (G : Finset (ℤ × ℤ)),
+      ↑(Finset.image (fun g => g.1 - g.2) G).card ≤
+        ↑(V.sup fun v => (Finset.image (fun g => v.1 * g.1 + v.2 * g.2) G).card) ^ 1.6722837
+AK.real_theorem : AK.RealStatement
+AK.integer_theorem : AK.IntegerStatement
+def AK.slopes : Finset ℚ :=
+Finset.image (fun t => 1 / (↑AK.Mcert + 1 + t) - 1) (AK.Qset AK.Mcert)
+def AK.directions : Finset (ℤ × ℤ) :=
+Finset.image AK.dir AK.slopes
+AK.real_bound : ∀ (E : Finset (ℝ × ℝ)),
+  ↑(Finset.image (fun p => p.1 - p.2) E).card ≤
+    ↑(AK.slopes.sup fun r => (Finset.image (fun p => p.1 + ↑r * p.2) E).card) ^ 1.6722837
+AK.integer_bound : ∀ (G : Finset (ℤ × ℤ)),
+  ↑(Finset.image (fun g => g.1 - g.2) G).card ≤
+    ↑(AK.directions.sup fun v => (Finset.image (fun g => v.1 * g.1 + v.2 * g.2) G).card) ^ 1.6722837
+@AK.entropy_bound : ∀ {α : Type} (μ : KT.FinDist α) (X Y : α → ℝ) (m : ℝ),
+  (∀ r ∈ AK.slopes, (μ.H fun x => X x + ↑r * Y x) ≤ m) → (μ.H fun x => X x - Y x) ≤ 1.6722837 * m
+@AK.kakeya_cert_exact : ∀ {α : Type} (μ : KT.FinDist α) (X Y : α → ℝ) (m : ℝ),
+  (∀ t ∈ AK.Qset AK.Mcert, (μ.H fun x => X x + ↑(1 / (↑AK.Mcert + 1 + t) - 1) * Y x) ≤ m) →
+    (μ.H fun x => X x - Y x) ≤ ↑(9001305207589498057524462501128 / 5382642501344198509511937369747) * m
+'AK.real_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK.integer_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK.entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK.kakeya_cert_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
